@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cannon Car Care</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#313030",
+                        "on-surface-variant": "#d8c3ad",
+                        "on-tertiary": "#283044",
+                        "on-primary-fixed-variant": "#653e00",
+                        "tertiary": "#c4cce6",
+                        "on-primary-container": "#613b00",
+                        "on-secondary": "#233144",
+                        "background": "#131313",
+                        "primary": "#ffc174",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-container": "#201f1f",
+                        "tertiary-fixed-dim": "#bec6e0",
+                        "on-error": "#690005",
+                        "secondary-fixed": "#d5e3fd",
+                        "on-tertiary-fixed-variant": "#3f465c",
+                        "on-error-container": "#ffdad6",
+                        "outline": "#a08e7a",
+                        "on-tertiary-container": "#3b4358",
+                        "on-primary-fixed": "#2a1700",
+                        "surface-dim": "#131313",
+                        "on-background": "#e5e2e1",
+                        "secondary-container": "#3c4a5e",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-tint": "#ffb95f",
+                        "on-secondary-container": "#abb9d2",
+                        "primary-container": "#f59e0b",
+                        "surface-container-highest": "#353534",
+                        "on-surface": "#e5e2e1",
+                        "tertiary-container": "#a9b0c9",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "inverse-primary": "#855300",
+                        "surface": "#131313",
+                        "tertiary-fixed": "#dae2fd",
+                        "on-primary": "#472a00",
+                        "primary-fixed-dim": "#ffb95f",
+                        "surface-variant": "#353534",
+                        "secondary": "#b9c7e0",
+                        "outline-variant": "#534434",
+                        "error": "#ffb4ab",
+                        "secondary-fixed-dim": "#b9c7e0",
+                        "on-tertiary-fixed": "#131b2e",
+                        "on-secondary-fixed-variant": "#3a485c",
+                        "primary-fixed": "#ffddb8",
+                        "error-container": "#93000a",
+                        "on-secondary-fixed": "#0d1c2f",
+                        "surface-container-high": "#2a2a2a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-lg": "64px",
+                        "container-max": "1280px",
+                        "margin-md": "32px",
+                        "margin-sm": "16px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "display": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "code": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "code": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Shared Component -->
+<nav class="bg-background dark:bg-background sticky top-0 w-full z-50 border-b border-outline-variant dark:border-outline-variant">
+<div class="flex justify-between items-center px-gutter h-20 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined font-bold text-[24px]">build</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-extrabold text-on-surface dark:text-on-surface uppercase tracking-tight">CANNON CAR CARE</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center gap-6 text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">phone</span>
+<span class="font-label-md text-label-md">905.547.4400</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">location_on</span>
+<span class="font-label-md text-label-md">710 Cannon St E, Hamilton</span>
+</div>
+</div>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative w-full min-h-[870px] flex items-center bg-surface-container-lowest border-b border-outline-variant overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-40">
+<img alt="Hero Background" class="w-full h-full object-cover object-center" data-alt="A high-contrast, moody photograph of a sleek modern Volvo positioned inside a pristine, industrial automotive repair shop. The lighting is dramatic, highlighting the metallic contours of the vehicle against the deep shadows of the garage. The scene conveys precision, technical expertise, and a premium high-end service environment characterized by dark gray tones and subtle brushed steel textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzOoqNBohZeFnTA7cMcMOrJrnNr952DTihQaakzzLJFeYtjRxkqsbf0qy12TBP6dljZEUXlVxq5vtW13cuKmduARc4CrwJotudjIYMvOvopk_N8tYAjpS6PJldZPxGToMGAwLG5wJkDbGno4ZPAMgABS9X0d1HEd7Cu5uMS0-CM4pmu9l7NyKkxjtosTGc-kKaESHetdbfJ5sEmMEO4K5sFjwPyOKGH0eP1y1gPBYCrq8ZRd4I_y2yE8np662pTOT25iII8SxI1Ck"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-gutter py-margin-lg">
+<div class="max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container border border-outline-variant text-primary font-label-md text-label-md mb-6">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Formerly Jonathan's Swedish Car Repair</span>
+</div>
+<h1 class="font-display text-display text-on-surface mb-6 uppercase">Precision Care for Your Volvo.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 border-l-2 border-primary pl-4">Over 30 years of family-owned expertise in Hamilton. We deliver professional-grade diagnostics, maintenance, and repair with uncompromising quality.</p>
+</div>
+</div>
+</section>
+<!-- Hiring & Location Banner -->
+<section class="bg-surface-container border-b border-outline-variant relative overflow-hidden group transition-colors" id="hiring">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary"></div>
+<div class="max-w-container-max mx-auto px-gutter py-6 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-primary text-[28px]">storefront</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">We're Open at 710 Cannon Street East!</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Visit our newly updated facility in Hamilton.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 pl-0 md:pl-8 border-l-0 md:border-l border-outline-variant">
+<div>
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-1">Join Our Team</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We're looking for apprentices and licensed mechanics.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Volvo Specialists Section -->
+<section class="py-margin-lg bg-background w-full max-w-container-max mx-auto px-gutter" id="volvo-care">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6 uppercase">Swedish Automotive Engineering Specialists.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">Modern Volvos require specialized diagnostic tools and a deep understanding of their complex systems. Our shop is equipped with dealer-level technology and decades of hands-on experience specific to the brand.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="bg-surface-container p-6 rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-primary mb-4 text-[32px]">memory</span>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-2">VIDA Diagnostics</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Full system scans, module programming, and precise fault isolation.</p>
+</div>
+<div class="bg-surface-container p-6 rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-primary mb-4 text-[32px]">engineering</span>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-2">OEM Standards</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We utilize genuine or premium OE-equivalent parts for uncompromised reliability.</p>
+</div>
+</div>
+</div>
+<div class="relative h-[500px] rounded-lg overflow-hidden border border-outline-variant">
+<img alt="Mechanic working on engine" class="w-full h-full object-cover" data-alt="A close-up, highly detailed image of a professional mechanic's hands working meticulously on a clean, modern vehicle engine block. The setting is an industrial garage illuminated by crisp, bright task lighting against a darker background. The metallic textures of the engine components and the mechanic's tools are sharp and distinct, emphasizing precision and technical expertise in an upscale repair environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2B_SVWLlxXQE3ha2YtDFwVo2RWoXqbLu-84pIzu3fdPdG2g_v9xzoQ1jZtEQyGfFWWDhRNU2-Xz4mUmH-VEoEiiIFi7DU0VzsE5rdsl2UD9p6OeSwpCs9ripYX4QKQ83aQFAwjCUN4EniAExbFL3jmMlkKl2MFJpGucEwcYms6nVgPE3E3RvxomMv9UEo3_Fs_pRMhDSLSkpwOFKocyRtbilenFno_NO-UmDcnwzrLw76OsB3DnMAnNP-Tdnc5GAXbMHl7uQDxdA"/>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-margin-lg bg-surface-container-low border-y border-outline-variant" id="services">
+<div class="w-full max-w-container-max mx-auto px-gutter">
+<div class="text-center max-w-3xl mx-auto mb-12">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4 uppercase">Comprehensive Service Offerings</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">From routine fluid changes to complex mechanical overhauls, we manage every aspect of your vehicle's health.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service Card 1 -->
+<div class="bg-surface p-6 rounded-lg border border-outline-variant transition-colors group">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex items-center justify-center mb-6 transition-colors">
+<span class="material-symbols-outlined text-on-surface transition-colors">tire_repair</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-2">Tires &amp; Wheels</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Premium tire mounting, balancing, rotations, and seasonal changeovers.</p>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface p-6 rounded-lg border border-outline-variant transition-colors group">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex items-center justify-center mb-6 transition-colors">
+<span class="material-symbols-outlined text-on-surface transition-colors">architecture</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-2">Alignments</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Precision laser alignments to ensure optimal handling and even tire wear.</p>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface p-6 rounded-lg border border-outline-variant transition-colors group">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex items-center justify-center mb-6 transition-colors">
+<span class="material-symbols-outlined text-on-surface transition-colors">oil_barrel</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-2">Scheduled Maintenance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Factory-recommended service intervals, fluid flushes, and comprehensive inspections.</p>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-surface p-6 rounded-lg border border-outline-variant transition-colors group">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex items-center justify-center mb-6 transition-colors">
+<span class="material-symbols-outlined text-on-surface transition-colors">car_repair</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-2">Major Repairs</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Engine diagnostics, transmission service, suspension rebuilding, and brake systems.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Legacy / About Us -->
+<section class="py-margin-lg bg-background w-full max-w-container-max mx-auto px-gutter" id="about-us">
+<div class="flex flex-col-reverse lg:flex-row gap-12 items-center">
+<div class="w-full lg:w-1/2 grid grid-cols-2 gap-4">
+<img alt="Shop interior" class="w-full h-64 object-cover rounded-lg border border-outline-variant" data-alt="An atmospheric shot of a well-organized automotive tool box and workshop area in a professional garage. The lighting is low and moody, emphasizing the dark, sturdy metallic textures of the red tool cabinets and various steel wrenches laid out. The aesthetic is highly industrial, clean, and speaks to decades of disciplined mechanical craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAducJzzjHDXMTEYSNWqSWgmx3qvRBTjf739ZtEXdzi6-paIzmbrL6m30WnSKAR7vST4a89423by3YKT4xGNj5N0-TmeOENCqacitfF-9bxI86__-Ifw4DBko3z78Gtb62kV_Z10vP-N6r1Q_dDiKgbPi42-ERIT4gkYl7h0KUKLmX9czMx1RjG34EzjLIeug80bSdKKVqjeiyls4_7C-Y-U960s1JHxafaM3jqPuLpIfhCb6xv8LLHG1o6KvmoTXBjTH6D58swB0w"/>
+<div class="bg-surface-container rounded-lg border border-outline-variant flex flex-col items-center justify-center p-6">
+<span class="font-display text-[64px] text-primary leading-none mb-2">30+</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase text-center">Years of Excellence</span>
+</div>
+</div>
+<div class="w-full lg:w-1/2">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6 uppercase">Our Legacy in Hamilton.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">Founded as Jonathan's Swedish Car Repair, we have spent over three decades building a reputation for honesty, precision, and unwavering dedication to our craft. Our recent transition to Cannon Car Care marks a new chapter in our facility, but our core values remain unchanged.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">We treat every vehicle as if it were our own, providing transparent communication and expert solutions. When you leave your keys with us, you're partnering with a family-owned business that values long-term relationships over quick fixes.</p>
+<div class="flex items-center gap-4 border-t border-outline-variant pt-6">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-primary">handshake</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface uppercase">Trusted by Generations</p>
+<p class="font-body-md text-body-md text-on-surface-variant">A commitment to community and quality.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Contact -->
+<section class="py-margin-lg bg-surface-container-low border-t border-outline-variant">
+<div class="w-full max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-1 flex flex-col justify-center">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8 uppercase">Find Us</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-1">Address</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">710 Cannon Street East<br/>Hamilton, ON L8L 2G7</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">phone</span>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-1">Phone</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">905.547.4400</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">mail</span>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-1">Email</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">jonathan@cannoncarcare.ca</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">schedule</span>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase mb-1">Hours</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Mon - Fri: 8:00 AM - 5:00 PM<br/>Sat - Sun: Closed</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2 h-[400px] bg-surface rounded-lg border border-outline-variant overflow-hidden flex items-center justify-center" data-location="Hamilton, ON, 710 Cannon Street East" style="">
+<!-- Placeholder for Map -->
+<div class="text-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[48px] mb-2 opacity-50">map</span>
+<p class="font-label-md text-label-md uppercase">Map View Unavailable</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full border-t border-outline-variant dark:border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center py-margin-md px-gutter w-full max-w-container-max mx-auto gap-4">
+<div class="flex flex-col gap-2">
+<span class="font-headline-md text-headline-md font-bold text-on-surface dark:text-on-surface uppercase tracking-tight">CANNON CAR CARE</span>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Cannon Car Care. All rights reserved. Specialized Volvo Service in Hamilton.</p>
+</div>
+<div class="flex flex-wrap items-center gap-6">
+<span class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant">710 Cannon St E, Hamilton</span>
+<span class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant">905.547.4400</span>
+<span class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant">jonathan@cannoncarcare.ca</span>
+<span class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant">Privacy Policy</span>
+</div>
+</div>
+</footer>
+</body></html>
